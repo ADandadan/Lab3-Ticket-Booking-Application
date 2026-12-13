@@ -29,7 +29,7 @@ class Hotel extends StatelessWidget {
               borderRadius: BorderRadius.circular(12),
               image: DecorationImage(
                 fit: BoxFit.cover,
-                image: AssetImage(AppMedia.baseImage + '/' + hotel['image']),
+                image: AssetImage('${AppMedia.baseImage}/' + hotel['image']),
               ),
             ),
           ),

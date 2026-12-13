@@ -1,11 +1,9 @@
-import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:ticket_app/base/res/styles/app_styles.dart';
 import 'package:ticket_app/base/utils/app_json.dart';
 import 'package:ticket_app/base/utils/app_routes.dart';
 
 import '../../base/res/media.dart';
-import '../../base/widgets/hotel.dart';
 
 class AllHotels extends StatelessWidget {
   const AllHotels({super.key});

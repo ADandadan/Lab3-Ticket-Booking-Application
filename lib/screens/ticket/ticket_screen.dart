@@ -9,7 +9,6 @@ import '../../base/res/media.dart';
 import '../../base/res/styles/app_styles.dart';
 import '../../base/utils/app_json.dart';
 import '../../base/widgets/app_layout_builder_widget.dart';
-import 'package:flutter/material.dart';
 
 class TicketScreen extends StatefulWidget {
   const TicketScreen({super.key});
@@ -37,10 +36,6 @@ class _TicketScreenState extends State<TicketScreen> {
 
     return Scaffold(
       backgroundColor: AppStyles.bgColor,
-      appBar: AppBar(
-        title: Text("tickets"),
-        backgroundColor: AppStyles.bgColor,
-      ),
       body: Stack(
         children: [
           ListView(

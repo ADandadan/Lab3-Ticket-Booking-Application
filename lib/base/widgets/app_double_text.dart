@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:ticket_app/screens/home/all_tickets.dart';
 import '../res/styles/app_styles.dart';
 
 class AppDoubleText extends StatelessWidget {

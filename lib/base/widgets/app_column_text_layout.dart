@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:ticket_app/base/widgets/text-style_fourth.dart';
 import 'package:ticket_app/base/widgets/text_style_third.dart';
-import '../res/styles/app_styles.dart';
 
 class AppColumnTextLayout extends StatelessWidget {
   final String topText;
